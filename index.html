@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fitastic — der einfachste Workout-Tracker</title>
+  <meta name="description" content="Fitastic ist der einfachste Workout-Tracker. Kein Login, keine Werbung, keine Abo-Fallen. Tracke deine Sätze in Sekunden.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <style>
+    :root {
+      --accent: #1e40af; --accent-deep: #1e3a8a; --accent-soft: #e8edfb;
+      --text: #0f172a; --muted: #64748b; --line: #e5e9f0; --surface: #f5f7fa;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 680px; margin: 0 auto; padding: 0 20px; }
+    header {
+      background: linear-gradient(160deg, #fff 0%, var(--accent-soft) 100%);
+      padding: 72px 0 64px; text-align: center;
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-size: 30px; font-weight: 800; letter-spacing: -0.03em; color: var(--accent);
+    }
+    .brand svg { width: 34px; height: 34px; }
+    header p.tag { margin-top: 14px; font-size: 20px; color: var(--muted); font-weight: 500; }
+    section { padding: 48px 0; border-bottom: 1px solid var(--line); }
+    h2 { font-size: 24px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 20px; }
+    ul.feat { list-style: none; display: grid; gap: 14px; }
+    ul.feat li { display: flex; gap: 12px; align-items: flex-start; }
+    ul.feat li b { color: var(--text); }
+    .check {
+      flex-shrink: 0; width: 24px; height: 24px; border-radius: 7px;
+      background: var(--accent-soft); color: var(--accent);
+      display: flex; align-items: center; justify-content: center; margin-top: 2px;
+    }
+    .check svg { width: 15px; height: 15px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--line);
+      border-radius: 16px; padding: 24px; margin-top: 8px;
+    }
+    a { color: var(--accent); }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--accent); color: #fff; text-decoration: none;
+      font-weight: 650; padding: 12px 22px; border-radius: 12px; margin-top: 8px;
+    }
+    footer { padding: 32px 0 48px; text-align: center; color: var(--muted); font-size: 14px; }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 9v6M7 7v10M17 7v10M20 9v6M7 12h10"/></svg>
+        Fitastic
+      </div>
+      <p class="tag">Der einfachste Workout-Tracker.<br>Kein Login, keine Werbung, kein Schnickschnack.</p>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap">
+      <h2>Was Fitastic macht</h2>
+      <ul class="feat">
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></span><span><b>Sätze in Sekunden loggen.</b> Reps und Gewicht werden aus deinem letzten Training vorausgefüllt – du passt nur an, was sich geändert hat.</span></li>
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></span><span><b>Pausentimer, der mitdenkt.</b> Startet automatisch nach jedem Satz und meldet sich, wenn die Pause vorbei ist – auch bei gesperrtem Bildschirm.</span></li>
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></span><span><b>Dein Fortschritt im Blick.</b> Verlaufsdiagramme pro Übung, komplette Historie als Liste oder Kalender – aber nur, wenn du es sehen willst.</span></li>
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></span><span><b>Deine Daten gehören dir.</b> Alles wird lokal auf deinem iPhone gespeichert. Keine Registrierung, keine Cloud, kein Tracking.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="support">
+    <div class="wrap">
+      <h2>Support &amp; Kontakt</h2>
+      <p>Eine Frage, ein Fehler oder ein Wunsch? Schreib uns einfach – wir antworten so schnell wie möglich.</p>
+      <div class="card">
+        <p><b>E-Mail-Support</b></p>
+        <p style="color:var(--muted)">Für Hilfe, Feedback oder Fehlermeldungen rund um Fitastic:</p>
+        <a class="btn" href="mailto:haukesch@hotmail.com?subject=Fitastic%20Support">haukesch@hotmail.com</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Datenschutz</h2>
+      <p>Fitastic erhebt keine Daten und trackt dich nicht. Alle Trainingsdaten bleiben ausschließlich auf deinem Gerät. Details in unserer <a href="privacy.html">Datenschutzerklärung</a>.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2026 Hauke Schnepel · <a href="privacy.html">Datenschutz</a> · <a href="mailto:haukesch@hotmail.com">Kontakt</a></p>
+    </div>
+  </footer>
+</body>
+</html>
